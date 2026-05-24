@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Trash Vendor Pricer
+## Notes: Автоматически удаляет предметы по гибким критериям цены, качества и списков.
+## Version: 2.0
+## Author: ТвойНик
+## SavedVariables: TVP_Settings
+
+TrashVendorPricer.lua
